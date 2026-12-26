@@ -53,7 +53,7 @@ function PortfolioContent() {
   const mobileApps = useMemo(() => projects.filter((p) => Boolean(p.video) && p.categories.includes('Mobile')), []);
   const [selectedAppId, setSelectedAppId] = useState<string | null>(mobileApps[0]?.id ?? null);
   const [activeFilter, setActiveFilter] = useState<'All' | ProjectCategory>('All');
-  const [activeVideo, setActiveVideo] = useState<Project | null>(null);
+  const [activeMedia, setActiveMedia] = useState<Project | null>(null);
   const [activeSection, setActiveSection] = useState<NavSectionId | null>(null);
 
   useEffect(() => {
@@ -109,7 +109,7 @@ function PortfolioContent() {
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setActiveVideo(null);
+      if (e.key === 'Escape') setActiveMedia(null);
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
@@ -268,7 +268,7 @@ function PortfolioContent() {
             apps={mobileApps}
             selectedAppId={selectedAppId}
             onSelectApp={setSelectedAppId}
-            onExpandVideo={setActiveVideo}
+            onExpandVideo={setActiveMedia}
           />
         </ScrollReveal>
 
@@ -337,7 +337,7 @@ function PortfolioContent() {
                             loop
                             playsInline
                             preload="metadata"
-                            onClick={() => setActiveVideo(p)}
+                            onClick={() => setActiveMedia(p)}
                             className="h-full w-full object-contain cursor-pointer"
                           />
                           <div className="absolute bottom-2.5 right-2.5 flex items-center gap-1.5">
@@ -352,7 +352,34 @@ function PortfolioContent() {
                             )}
                             <button
                               type="button"
-                              onClick={() => setActiveVideo(p)}
+                              onClick={() => setActiveMedia(p)}
+                              className="inline-flex items-center gap-1 rounded-lg bg-slate-900/90 hover:bg-slate-800 px-2.5 py-1 text-xs text-slate-200 border border-slate-700/80 cursor-pointer"
+                            >
+                              <Maximize2 className="w-3 h-3" /> Expand
+                            </button>
+                          </div>
+                        </div>
+                      )}
+
+                      {!p.video && p.image && (
+                        <div className="relative mb-5 h-72 w-full overflow-hidden rounded-xl border border-slate-800 bg-slate-950 flex items-center justify-center">
+                          <img
+                            src={p.image}
+                            alt={`${p.title} screenshot`}
+                            loading="lazy"
+                            onClick={() => {
+                              setActiveMedia(p);
+                              trackEvent('project_preview_open', { project: p.id });
+                            }}
+                            className="h-full w-full object-contain cursor-pointer"
+                          />
+                          <div className="absolute bottom-2.5 right-2.5 flex items-center gap-1.5">
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setActiveMedia(p);
+                                trackEvent('project_preview_open', { project: p.id });
+                              }}
                               className="inline-flex items-center gap-1 rounded-lg bg-slate-900/90 hover:bg-slate-800 px-2.5 py-1 text-xs text-slate-200 border border-slate-700/80 cursor-pointer"
                             >
                               <Maximize2 className="w-3 h-3" /> Expand
@@ -404,18 +431,30 @@ function PortfolioContent() {
                         ))}
                       </div>
 
-                      {(p.repo || p.live || p.video) && (
+                      {(p.repo || p.live || p.video || p.image) && (
                         <div className="flex flex-wrap items-center gap-5 mt-auto pt-5 border-t border-slate-800/60">
                           {p.video && (
                             <button
                               type="button"
                               onClick={() => {
-                                setActiveVideo(p);
+                                setActiveMedia(p);
                                 trackEvent('project_demo_open', { project: p.id });
                               }}
                               className={`${actionLink} cursor-pointer`}
                             >
                               Demo <Play className="w-3.5 h-3.5" />
+                            </button>
+                          )}
+                          {!p.video && p.image && (
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setActiveMedia(p);
+                                trackEvent('project_preview_open', { project: p.id });
+                              }}
+                              className={`${actionLink} cursor-pointer`}
+                            >
+                              Preview <Maximize2 className="w-3.5 h-3.5" />
                             </button>
                           )}
                           {p.live && (
@@ -599,35 +638,43 @@ function PortfolioContent() {
         </div>
       </footer>
 
-      {/* Fullscreen Video Lightbox */}
-      {activeVideo?.video && (
+      {/* Fullscreen Media Lightbox */}
+      {(activeMedia?.video || activeMedia?.image) && (
         <div
           className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 backdrop-blur-sm p-4"
-          onClick={() => setActiveVideo(null)}
+          onClick={() => setActiveMedia(null)}
         >
           <div
             className="relative max-w-4xl w-full rounded-2xl border border-slate-800 bg-slate-900 p-4 flex flex-col items-center"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="w-full flex items-center justify-between mb-3">
-              <h3 className="text-sm font-medium text-white">{activeVideo.title}</h3>
+              <h3 className="text-sm font-medium text-white">{activeMedia.title}</h3>
               <button
                 type="button"
-                onClick={() => setActiveVideo(null)}
+                onClick={() => setActiveMedia(null)}
                 className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 cursor-pointer"
-                aria-label="Close video"
+                aria-label="Close preview"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
-            <video
-              src={activeVideo.video}
-              controls
-              autoPlay
-              loop
-              playsInline
-              className="max-h-[80vh] w-auto rounded-lg bg-black"
-            />
+            {activeMedia.video ? (
+              <video
+                src={activeMedia.video}
+                controls
+                autoPlay
+                loop
+                playsInline
+                className="max-h-[80vh] w-auto rounded-lg bg-black"
+              />
+            ) : (
+              <img
+                src={activeMedia.image}
+                alt={`${activeMedia.title} preview`}
+                className="max-h-[80vh] w-auto rounded-lg bg-black object-contain"
+              />
+            )}
           </div>
         </div>
       )}
