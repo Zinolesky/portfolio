@@ -10,6 +10,10 @@ My core expertise spans **Python** (FastAPI, Django), **.NET 8** (C#, ASP.NET Co
 
 ## Selected Projects
 
+### Zero Browser — Privacy-First Ad-Blocking Web Browser
+A cross-platform Firefox/Gecko-based desktop web browser engineered for 0 ads, 0 trackers, and 0 malicious redirects using patch-based Artifact Builds and automated Windows/macOS/Linux GitHub Actions releases. Ships with the built-in privileged **Zero Shield** engine (indexed ABP/uBlock Origin network matcher, DNS CNAME uncloaking, HTTP 3xx & pop-under Redirect Guard, `filterResponseData` JSON stream pruning, scriptlets, and interactive Element Zapper), Obsidian & Electric Blue / Arctic Frost chrome, Zero Stealth private windows, custom Win32 PE icon & `VS_VERSION_INFO` patching, and 68+ automated Node.js unit tests.
+- **Repository:** [github.com/Zinolesky/zero-browser](https://github.com/Zinolesky/zero-browser)
+
 ### Prime Supermarket POS (v2.2) — Hybrid Offline-First Retail System
 An enterprise offline-first retail POS terminal and cloud synchronization backend built with .NET 8, WPF (MVVM), SQLite (WAL mode), ASP.NET Core Minimal APIs, EF Core 8, and PostgreSQL 16. Features sub-15ms local authentication (Argon2id + Windows DPAPI), automated SQLite hot backups, bidirectional Outbox cloud sync with Dead-Letter Queue, GS1 variable-measure EAN-13 barcode parsing, wholesale tier pricing, loyalty & store credit wallets, CSV import/export, and raw ESC/POS receipt spooling.
 - **Repository:** [github.com/Zinolesky/pos-system](https://github.com/Zinolesky/pos-system)
