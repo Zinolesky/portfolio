@@ -6,12 +6,12 @@ I am a B.Sc. Computer Science graduate specializing in backend development and m
 
 ## Technical Skills
 
-My core expertise spans **Python** (FastAPI, Django), **.NET 8** (C#, ASP.NET Core, EF Core 8, WPF MVVM), and **Go**, complemented by cross-platform mobile development with **React Native**, **Kotlin**, and **Flutter**.
+My core expertise spans **Python** (FastAPI, Django), **.NET 8** (C#, ASP.NET Core, EF Core 8, WPF MVVM), **Go**, **Next.js**, and **Supabase**, complemented by cross-platform mobile development with **React Native (Expo)**, **Kotlin**, and **Flutter**, plus **Docker** and **GitHub Actions** CI/CD.
 
 ## Selected Projects
 
 ### Zero Browser — Privacy-First Ad-Blocking Web Browser
-A cross-platform Firefox/Gecko-based desktop web browser engineered for 0 ads, 0 trackers, and 0 malicious redirects using patch-based Artifact Builds and automated Windows/macOS/Linux GitHub Actions releases. Ships with the built-in privileged **Zero Shield** engine (indexed ABP/uBlock Origin network matcher, DNS CNAME uncloaking, HTTP 3xx & pop-under Redirect Guard, `filterResponseData` JSON stream pruning, scriptlets, and interactive Element Zapper), Obsidian & Electric Blue / Arctic Frost chrome, Zero Stealth private windows, custom Win32 PE icon & `VS_VERSION_INFO` patching, and 68+ automated Node.js unit tests.
+A cross-platform Firefox/Gecko-based desktop web browser engineered for 0 ads, 0 trackers, and 0 malicious redirects using patch-based Artifact Builds and automated Windows/macOS/Linux GitHub Actions releases. Ships with the built-in privileged **Zero Shield v0.5.5** engine (indexed ABP/uBlock Origin network matcher, DNS CNAME uncloaking, HTTP 3xx & pop-under Redirect Guard, `filterResponseData` JSON stream pruning, scriptlets, and interactive Element Zapper), Obsidian & Electric Blue / Arctic Frost chrome, Zero Stealth private windows, custom Win32 PE icon & `VS_VERSION_INFO` patching, and 75 automated Node.js unit & packaging tests.
 - **Repository:** [github.com/Zinolesky/zero-browser](https://github.com/Zinolesky/zero-browser)
 
 ### Prime Supermarket POS (v2.2) — Hybrid Offline-First Retail System
@@ -33,7 +33,7 @@ Full-stack Progressive Web App (React, VitePWA, Tailwind CSS, PDF.js) and contai
 - **Live Site:** [pdfguru-liart.vercel.app](https://pdfguru-liart.vercel.app)
 
 ### ChatFlow — Video-First Social App
-A video-first social media application featuring a private DM reel playlist that transitions seamlessly into an algorithmic discovery feed using React Native, TypeScript, Go, and Supabase (PostgreSQL).
+A cross-platform social video application spanning a **React Native** (Expo SDK 58, Expo Router, FlashList, Reanimated) mobile app and a **Next.js 16** (App Router) split-pane web client sharing one **Supabase** PostgreSQL backend (17 migrations, Row-Level Security / RLS, PL/pgSQL RPCs, Realtime channels, and Edge Functions for Expo push notifications). Pairs a hybrid DM-to-Flow Reel engine with a pure **Go 1.22+** context-aware recommendation and feed-stitcher microservice featuring exponential time-decay affinities, session deduplication, and race-tested concurrency.
 
 ### Flutter 2D Football Tactical Whiteboard
 Interactive 60 FPS football strategy and tactical pitch drawing application built with Flutter, Dart, and `CustomPainter`.
