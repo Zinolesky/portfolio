@@ -12,6 +12,7 @@ export interface Project {
   repo?: string;
   live?: string;
   video?: string;
+  image?: string;
   orientation?: "portrait" | "landscape";
   iconGradient?: string;
   iconKey?: "shield" | "map" | "video" | "pitch";
@@ -44,7 +45,7 @@ export const skills: Record<string, string[]> = {
   ],
   Mobile: ["React Native", "Flutter", "CustomPainter", "Progressive Web Apps (PWA)"],
   "Data & Spatial": ["PostgreSQL", "PostGIS", "SQLite (WAL)", "JSI SQLite"],
-  "DevOps & AI": ["Docker", "Docker Compose", "Vercel", "Gemini API", "PyMuPDF", "Google Maps API", "pytest", "Git"],
+  "DevOps & AI": ["Docker", "Docker Compose", "GitHub Actions", "Vercel", "Gemini API", "PyMuPDF", "Google Maps API", "pytest", "Git"],
 };
 
 export const education = {
@@ -85,6 +86,29 @@ export const experience = [
 ];
 
 export const projects: Project[] = [
+  {
+    id: "zero-browser",
+    title: "Zero Browser — Privacy-First Ad-Blocking Web Browser",
+    shortName: "Zero Browser",
+    date: "December 2026",
+    categories: ["Web & Desktop"],
+    stack: [
+      "Firefox / Gecko",
+      "JavaScript (WebExtensions)",
+      "Python",
+      "Win32 PE Patching",
+      "Node.js",
+      "GitHub Actions",
+    ],
+    flow: ["Firefox/Gecko Base", "6-Layer Zero Shield", "CNAME & Redirect Guard", "Obsidian/Frost Chrome"],
+    points: [
+      "Cross-platform Firefox/Gecko-based desktop web browser engineered for 0 ads, 0 trackers, and 0 malicious redirects using patch-based Artifact Builds with automated Windows, macOS, and Linux GitHub Actions release packaging.",
+      "Built-in privileged Zero Shield engine (v0.5.1) combining an indexed ABP/uBlock Origin network matcher, DNS CNAME uncloaking with TTL cache, HTTP 3xx & pop-under Redirect Guard (protecting OAuth/payment flows), JSON stream pruning via filterResponseData, allowlisted scriptlets, and an interactive Element Zapper.",
+      "Custom Obsidian & Electric Blue / Arctic Frost browser chrome, Zero Stealth private windows, live-telemetry New Tab dashboard, 8-variant Zero Icon Pack, Win32 PE icon & VS_VERSION_INFO patching in Python, and 68+ automated Node.js unit & packaging tests.",
+    ],
+    repo: "https://github.com/Zinolesky/zero-browser",
+    image: "/images/zero-browser.jpg",
+  },
   {
     id: "pos-system",
     title: "Prime Supermarket POS (v2.2) — Hybrid Offline-First Retail System",
