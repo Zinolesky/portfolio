@@ -12,7 +12,6 @@ My core expertise spans **Python** (FastAPI, Django), **.NET 8** (C#, ASP.NET Co
 
 ### Zero Browser — Privacy-First Desktop & Android Web Browser
 A cross-platform Firefox/Gecko desktop web browser (Windows, macOS, Linux via patch-based Artifact Builds) and native Android browser built with **Kotlin**, **Jetpack Compose (Material 3)**, and **Mozilla GeckoView**, packaged with automated GitHub Actions releases. Ships with the built-in privileged **Zero Shield v0.6.0** engine (fail-closed ABP/uBO matcher with `$popup`/`$popunder`/`$badfilter`, DNS CNAME uncloaking with `$cname` unbreak rules, All-Frames Subframe Redirect & Pop-under Guard, `filterResponseData` JSON stream pruning, and interactive Element Zapper), Obsidian & Electric Blue / Arctic Frost chrome, Zero Stealth private mode, 8-variant Zero Icon Pack, custom Win32 PE icon & `VS_VERSION_INFO` patching, Android MediaStore streaming downloads, and 92 passing Node.js & Android JUnit tests.
-- **Repository:** [github.com/Zinolesky/zero-browser](https://github.com/Zinolesky/zero-browser)
 
 ### PDFGuru — Universal PDF Suite & AI Form Filler (PWA)
 Full-stack 4-tab PDF suite (**Fill | Edit | Organize | Convert**) deployed on **Vercel Services** combining a Vite React PWA (with IndexedDB self-healing template caching), a **Hono** (TypeScript) OIDC presigned **Vercel Blob** service, and a Cloud Run-ready **FastAPI** Docker Container Function. Features a 4-stage universal Q→A form-filling pipeline (PyMuPDF vector-geometry scraping & Tesseract OCR, native AcroForm extraction, 2-tier Gemini Multimodal Vision with underline/comb-box snapping, digit-safe fuzzy checkbox matching, zero-drop `DejaVuSans` Unicode stamping, and stateless fallback), visual PDF editing/redaction, browser-side page organization, bidirectional Office/Image/OCR conversion (LibreOffice headless, `pdf2docx`, `python-docx`/`pptx`, `openpyxl`), and 10 `pytest` regression suites.
@@ -36,7 +35,6 @@ Interactive 60 FPS **Flutter** (`CustomPainter`) football strategy and animation
 
 ### Mobile Campus Navigation System (Final Year Project)
 Full-stack mobile spatial application delivering venue discovery and turn-by-turn routing across Bowen University campus using React Native, Django REST Framework, PostgreSQL + PostGIS (GiST spatial indexing under 150ms), and Google Maps APIs.
-- **Repository:** [github.com/Zinolesky/Final-Year-Project](https://github.com/Zinolesky/Final-Year-Project)
 
 ### The Road to Python — Interactive Curriculum Platform
 Full-stack Django learning platform hosting a 9-phase Python programming roadmap deployed on Vercel.
