@@ -149,7 +149,6 @@ export const projects: Project[] = [
       "Built-in privileged Zero Shield v0.6.0 engine featuring a fail-closed ABP/uBO matcher ($popup/$popunder/$badfilter), DNS CNAME uncloaking with $cname unbreak rules, All-Frames Subframe Redirect & Pop-under Guard (with OAuth/CAPTCHA exemptions), JSON stream pruning via filterResponseData, and an interactive Element Zapper.",
       "Obsidian & Electric Blue / Arctic Frost chrome, Zero Stealth private mode, 8-variant Zero Icon Pack, Win32 PE icon & VS_VERSION_INFO patching in Python, Android MediaStore streaming downloads & bidirectional tab-swipe gestures, and 92 passing Node.js + Android JUnit unit tests.",
     ],
-    repo: "https://github.com/Zinolesky/zero-browser",
     image: "/images/zero-browser.jpg",
   },
   {
@@ -263,7 +262,6 @@ export const projects: Project[] = [
       "PostgreSQL database with PostGIS GiST spatial indexing serving spatial search queries under 150ms average response time via Django REST endpoints.",
       "Real-time interactive mapping, custom venue markers, and polyline walking/driving paths integrated with Google Maps APIs.",
     ],
-    repo: "https://github.com/Zinolesky/Final-Year-Project",
     video: "/videos/campus-nav.mp4",
     orientation: "portrait",
     iconGradient: "from-sky-500 to-indigo-600",
