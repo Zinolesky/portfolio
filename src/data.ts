@@ -172,7 +172,7 @@ export const projects: Project[] = [
     points: [
       "Full-stack 4-tab PDF suite (Fill, Edit, Organize, Convert) deployed on Vercel Services: Vite React PWA with IndexedDB self-healing template caching, a Hono TypeScript service for OIDC presigned Vercel Blob uploads, and a portable Cloud Run-ready FastAPI Docker Container Function.",
       "4-stage universal Q→A form-filling pipeline combining PyMuPDF vector-geometry scraping & Tesseract OCR, native AcroForm extraction, 2-tier Gemini Multimodal Vision (Interactions API + JSON Schema) snapped onto underlines/comb-boxes, digit-safe fuzzy checkbox matching, zero-drop Unicode stamping (DejaVuSans), and stateless fallback generation.",
-      "Built-in visual PDF editor (Quick Text Replace, true redaction, compress, protect/unlock, flatten), 100% browser-side page organizer/merger/splitter, bidirectional Office/Image/OCR converter (LibreOffice headless, pdf2docx, python-docx/pptx, openpyxl), and 10 pytest regression test suites.",
+      "Built-in visual PDF editor (Quick Text Replace, true redaction, compress, protect/unlock, flatten), 100% browser-side page organizer/merger/splitter, bidirectional Office/Image/OCR converter (LibreOffice headless, pdf2docx, python-docx/pptx, openpyxl), full Dark Mode across all 4 tabs with always-on preview zoom and persistent text size presets, and 10 pytest regression test suites.",
     ],
     repo: "https://github.com/Zinolesky/PDFGuru",
     live: "https://pdfguru-liart.vercel.app",
@@ -222,7 +222,7 @@ export const projects: Project[] = [
     stack: ["React Native (Expo)", "Reanimated & FlashList", "Next.js 16", "TypeScript", "Go", "Supabase (RLS & Realtime)"],
     flow: ["DM Chat Queue", "135° Bridge Handoff", "Go Context Recommender", "Supabase Realtime & Push"],
     points: [
-      "Cross-platform social video platform spanning a React Native (Expo SDK 58, Expo Router, FlashList, Reanimated) mobile app and a Next.js 16 (App Router) split-pane web client sharing one Supabase PostgreSQL backend with 17 migrations, Row-Level Security (RLS), PL/pgSQL RPCs, and Realtime subscriptions.",
+      "Cross-platform social video platform spanning a React Native (Expo SDK 58, Expo Router, FlashList, Reanimated) mobile app and a Next.js 16 (App Router) split-pane web client sharing one Supabase PostgreSQL backend with 23 migrations (including voice notes, private DM attachments, and last-seen presence), Row-Level Security (RLS), PL/pgSQL RPCs, and Realtime subscriptions.",
       "Hybrid DM-to-Flow Reel engine transitioning friend-shared DM playlists seamlessly into an infinite algorithmic discovery stream powered by a pure Go 1.22+ context-aware recommendation & feed-stitcher microservice (exponential time-decay affinities, hashtag/creator scoring, session deduplication, and race-tested Go suite).",
       "Inverted real-time Direct Messaging with swipe-to-reply, emoji reactions, story reply thumbnails, delivery/seen receipts, 24-hour Stories, Creation Studio with audio overlays, and database-triggered Expo push notifications via Supabase Edge Functions.",
     ],
