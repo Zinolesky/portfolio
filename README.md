@@ -33,6 +33,7 @@ A cross-platform social video application spanning a **React Native** (Expo SDK 
 
 ### Football Tactical Whiteboard & Reactive GNN Engine
 Interactive 60 FPS **Flutter** (`CustomPainter`) football strategy and match-replay studio featuring 3D broadcast projection, humanoid SAOT renderer with Law 11 VAR offside detection, MBN2 binary match replay subsystem, IFAB kick-off formations, real league rosters, 3-state Goalkeeper logic, Web-safe PWA recording exports, and an embedded **Reactive GNN Engine** trained via PyTorch & **PyTorch Geometric** (`GATv2Conv` + BiGRU) on SkillCorner 10 Hz broadcast tracking data with zero-allocation inference buffers. Includes multi-platform GitHub Actions CI/CD (Android APK/AAB, Web, Windows, Linux, macOS, iOS) and **84 passing Flutter tests**.
+- **Live Web App:** [football-analysis-tau.vercel.app](https://football-analysis-tau.vercel.app)
 
 ### Bowen Navigation — Mobile Campus Navigation System
 Full-stack campus navigation platform for Bowen University (**Expo SDK 58**, **Django REST**, **GeoDjango**, **PostgreSQL + PostGIS** GiST spatial indexing under 150ms, **Redis**, Google Maps API) delivering mode-aware A\* routing over 33 mapped pathways & 38 POIs, 1-tap Campus SOS emergency routing, Expo Speech voice guidance, offline disk caching with an on-device TypeScript A\* fallback, OpenAPI 3.0 schema, and a hardened Caddy/Docker Compose production stack verified by GitHub Actions CI.
