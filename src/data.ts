@@ -238,7 +238,7 @@ export const projects: Project[] = [
     title: "Football Tactical Whiteboard & Reactive GNN Engine",
     shortName: "Tactical 2D",
     date: "December 2026",
-    categories: ["Mobile"],
+    categories: ["Mobile", "Web & Desktop"],
     stack: ["Flutter", "Dart", "CustomPainter", "PyTorch Geometric (GNN)", "GitHub Actions"],
     flow: ["SkillCorner GNN (PyTorch)", "MBN2 Replay & 3D SAOT", "CustomPainter (60 FPS)", "Multi-Platform CI/CD"],
     points: [
@@ -246,6 +246,7 @@ export const projects: Project[] = [
       "Embedded on-device Reactive GNN engine trained via a modular PyTorch + PyTorch Geometric (GATv2Conv + BiGRU) pipeline on SkillCorner 10 Hz broadcast tracking data, optimized with canonical priorSlot heads, baseline caching, incremental encoding, and zero-allocation inference buffers.",
       "Automated multi-platform GitHub Actions CI/CD building Android (APK/AAB), Web, Windows, Linux, macOS, and iOS artifacts backed by 84 passing Flutter unit, widget, GNN, VAR, and web-recording tests.",
     ],
+    live: "https://football-analysis-tau.vercel.app",
     video: "/videos/tactical-whiteboard.mp4",
     orientation: "landscape",
     iconGradient: "from-green-500 to-emerald-800",
